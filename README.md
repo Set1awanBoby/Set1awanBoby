@@ -3,7 +3,7 @@
 </p>
 <hr>
 <h1 align="center">Hi <img src="https://raw.githubusercontent.com/ABSphreak/ABSphreak/master/gifs/Hi.gif" width="30px">, I'm Boby Setiawan</h1>
-<h3 align="center">Software Engineer | Data Analysis Enthusiast | Network Engineer</h3>
+<h3 align="center">Turu Engineer | Madang Enthusiast | Mabar Engineer</h3>
 </p>
 
 
